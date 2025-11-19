@@ -1,0 +1,209 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Creative Portfolio — Dark Purple</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">Hana<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">My Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <!-- Animated purple nebula / shapes -->
+    <div class="hero-bg">
+      <svg class="blobs" viewBox="0 0 800 400" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="g1" x1="0%" x2="100%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#4b0066" stop-opacity="1" />
+            <stop offset="100%" stop-color="#220033" stop-opacity="1" />
+          </linearGradient>
+        </defs>
+        <g fill="url(#g1)">
+          <path class="blob" d="M50 200 Q150 50 300 150 T650 180 Q750 300 650 350 T300 320 Q150 300 50 200 Z"></path>
+        </g>
+      </svg>
+      <div class="stars">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <h1>Hello — I'm Hana</h1>
+        <p>Designer &amp; Frontend Developer crafting clean &amp; delightful web experiences. welcome to my purple corner of the web.</p>
+        <div class="hero-cta">
+          <a href="#work" class="btn">View My Work</a>
+          <a href="#contact" class="btn outline">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-preview">
+        <!-- A floating device mockup with quick project thumbnails -->
+        <div class="device">
+          <div class="screen">
+            <div class="thumb thumb-1">Calendar</div>
+            <div class="thumb thumb-2">Ethiopian Hotel</div>
+            <div class="thumb thumb-3">Clothing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container">
+    <div class="about-left">
+      <h2>About Me</h2>
+      <p>I'm a creative frontend developer from Addis Ababa. I build user-focused websites and experiences — from booking systems to ecommerce. I enjoy combining clean code, subtle motion and thoughtful design.</p>
+      <ul class="skills">
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+        <li>UX &amp; Visual Design</li>
+      </ul>
+    </div>
+
+    <div class="about-right">
+      <!-- Animated female character (pure CSS + SVG) -->
+      <div class="character-scene" aria-hidden="true">
+        <svg class="character" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg" role="img">
+          <!-- hair -->
+          <ellipse cx="100" cy="60" rx="60" ry="50" class="hair" />
+          <!-- face -->
+          <circle cx="100" cy="110" r="36" class="face" />
+          <!-- eyes -->
+          <circle cx="86" cy="106" r="4" class="eye" />
+          <circle cx="114" cy="106" r="4" class="eye" />
+          <!-- smile -->
+          <path d="M86 122 Q100 134 114 122" stroke="#2b0b3c" stroke-width="2" fill="transparent" stroke-linecap="round" class="smile" />
+          <!-- body -->
+          <rect x="70" y="150" width="60" height="90" rx="12" class="dress" />
+          <!-- decorative badge -->
+          <circle cx="130" cy="180" r="6" class="badge" />
+        </svg>
+      </div>
+      <p class="note small">Animated character — subtle float animation to give life to the about area.</p>
+    </div>
+  </section>
+
+  <!-- MY WORK -->
+  <section id="work" class="work container">
+    <h2>My Work</h2>
+    <p class="lead">A selection of recent projects — click to see a quick preview.</p>
+
+<div class="projects">
+      <!-- Project 1: Calendar web app -->
+      <article class="project" data-title="Calendar Web App" data-desc="A responsive calendar app with event creation, reminders and color-coded categories." data-link="#">
+        <div class="project-visual">
+          <!-- simple calendar SVG -->
+          <svg viewBox="0 0 120 100" class="proj-svg" aria-hidden="true">
+            <rect x="6" y="12" width="108" height="82" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+            <rect x="12" y="20" width="96" height="12" rx="3" fill="rgba(255,255,255,0.12)"/>
+            <g transform="translate(12,36)" fill="rgba(255,255,255,0.10)">
+              <rect x="0" y="0" width="18" height="12" rx="2"/>
+              <rect x="22" y="0" width="18" height="12" rx="2"/>
+              <rect x="44" y="0" width="18" height="12" rx="2"/>
+            </g>
+          </svg>
+        </div>
+        <div class="project-info">
+          <h3>Calendar Web App</h3>
+          <p>Small scheduling app with drag &amp; drop week view and email reminders.</p>
+        </div>
+      </article>
+
+      <!-- Project 2: Ethiopian Hotel -->
+      <article class="project" data-title="Bole Horizon Hotel" data-desc="A modern booking site for a boutique hotel in Addis Ababa with availability calendar and local activity suggestions." data-link="#">
+        <div class="project-visual">
+          <svg viewBox="0 0 120 100" class="proj-svg" aria-hidden="true">
+            <rect x="10" y="30" width="100" height="56" rx="6" fill="rgba(255,255,255,0.06)"/>
+            <rect x="18" y="38" width="24" height="12" rx="3" fill="rgba(255,255,255,0.12)"/>
+            <rect x="48" y="38" width="24" height="12" rx="3" fill="rgba(255,255,255,0.12)"/>
+          </svg>
+        </div>
+        <div class="project-info">
+          <h3>Bole Horizon Hotel</h3>
+          <p>Booking platform tailored to travelers visiting Addis Ababa — multi-language support and secure checkout.</p>
+        </div>
+      </article>
+
+      <!-- Project 3: Clothing Shopping -->
+      <article class="project" data-title="Tena Clothing" data-desc="An ecommerce shop with product filters, cart and a smooth checkout flow." data-link="#">
+        <div class="project-visual">
+          <svg viewBox="0 0 120 100" class="proj-svg" aria-hidden="true">
+            <path d="M20 20 h80 v60 h-80 z" fill="rgba(255,255,255,0.06)"/>
+            <circle cx="60" cy="50" r="14" fill="rgba(255,255,255,0.12)"/>
+          </svg>
+        </div>
+        <div class="project-info">
+          <h3>Tena Clothing</h3>
+          <p>Responsive clothing store with product quick-view, wishlist and order tracking.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container">
+    <div class="contact-left">
+      <h2>Contact Me</h2>
+      <p>Want to work together? Tell me about your project and I’ll reply within a day.</p>
+      <form id="contactForm" class="contact-form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formMsg" class="small"></p>
+      </form>
+    </div>
+
+    <div class="contact-right">
+      <h3>Location — Addis Ababa</h3>
+      <div class="map-wrap">
+        <iframe
+          src="https://maps.google.com/maps?q=Addis%20Ababa%2C%20Ethiopia&z=12&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Addis Ababa map">
+        </iframe>
+      </div>
+
+      <div class="social">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+<footer class="site-footer">
+    <div class="container">© <span id="year"></span> Yoseph — Built with care in Addis Ababa.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
